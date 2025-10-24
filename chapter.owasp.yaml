@@ -1,0 +1,33 @@
+community:
+  - name: chapter-san-diego
+    platform: slack
+    url: https://owasp.slack.com/archives/CDTTLLUJE
+    description: Discuss local training opportunities
+leaders:
+  - name: Tom Spencer
+    email: tom.spencer@owasp.org
+    github: tomspencer
+  - name: Christian Dehoyos
+    email: christian.dehoyos@owasp.org
+  - name: George Callow
+    email: george.callow@owasp.org
+  - name: Nikolas Behar
+    email: nikolas.behar@owasp.org
+location:
+  country: United States
+  country_code: US
+  region: California
+  city: San Diego
+  latitude: 32.7174202
+  longitude: -117.162772
+meetup_group: Open-Web-Application-Security-Project-San-Diego-OWASP-SD
+name: OWASP San Diego
+repositories:
+  - name: www-chapter-san-diego
+    url: https://github.com/OWASP/www-chapter-san-diego
+    description: OWASP Foundation Web Repository
+tags:
+  - SD
+  - custom-tag-1
+  - custom-tag-2
+website: https://owasp.org/www-chapter-san-diego
